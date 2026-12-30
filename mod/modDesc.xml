@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<modDesc descVersion="105">
+  <author>R3D</author>
+  <version>1.0.0.0</version>
+  <title>
+    <de>R3D SK 30 · Dreiseitenkipper</de>
+    <en>R3D SK 30 · Three-way tipper</en>
+  </title>
+  <description>
+    <de>Zweiachsiger Sattelkipper für den R3D-truck. 30.000 l oder 40.000 l mit festem 50-cm-Aufsatz.</de>
+    <en>Twin-axle semi-trailer for the R3D-truck. 30,000 l or 40,000 l with fixed 50 cm extensions.</en>
+  </description>
+  <iconFilename>icon.dds</iconFilename>
+  <multiplayer supported="false" />
+  <l10n>
+    <text name="r3dWalls">
+      <de>Bordwanderhöhung</de>
+      <en>Side extensions</en>
+    </text>
+    <text name="r3dStandard">
+      <de>Standard · 30.000 l</de>
+      <en>Standard · 30,000 l</en>
+    </text>
+    <text name="r3dHigh">
+      <de>Aufsatz 50 cm · 40.000 l</de>
+      <en>50 cm extensions · 40,000 l</en>
+    </text>
+    <text name="r3dFrame">
+      <de>Rahmen</de>
+      <en>Chassis</en>
+    </text>
+    <text name="r3dPanels">
+      <de>Bordwände</de>
+      <en>Sideboards</en>
+    </text>
+    <text name="r3dTruckBlack">
+      <de>R3D-Rahmenschwarz</de>
+      <en>R3D chassis black</en>
+    </text>
+  </l10n>
+  <specializations>
+    <specialization name="r3dSideHold" className="R3DSideHold" filename="R3DSideHold.lua" />
+  </specializations>
+  <vehicleTypes>
+    <type name="r3dSK30" parent="trailer" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+      <specialization name="r3dSideHold" />
+    </type>
+  </vehicleTypes>
+  <storeItems>
+    <storeItem xmlFilename="r3dSK30.xml" />
+  </storeItems>
+</modDesc>
