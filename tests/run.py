@@ -13,14 +13,14 @@ PACKAGE = ROOT / 'build' / 'FS25_R3DAuflieger.zip'
 def run():
     with ZipFile(PACKAGE) as z:
         names = {p.name for p in (ROOT / 'mod').iterdir() if not p.name.startswith('.')}
-        assert len(z.namelist()) == len(names) == 16 and set(z.namelist()) == names
+        assert len(z.namelist()) == len(names) == 18 and set(z.namelist()) == names
         for name in names:
             assert z.read(name) == (ROOT / 'mod' / name).read_bytes(), name
             if name.endswith('.dds'):
                 assert z.read(name).startswith(b'DDS ')
         desc = ET.fromstring(z.read('modDesc.xml'))
         assert desc.findtext('author') == 'R3D42'
-        assert desc.findtext('version') == '1.1.0.0'
+        assert desc.findtext('version') == '1.2.0.0'
         assert desc.find('multiplayer').get('supported') == 'false'
         assert [x.get('xmlFilename') for x in desc.find('storeItems')] == ['r3dSK30.xml','r3dTD20.xml']
         assert [x.get('filename') for x in desc.find('extraSourceFiles')] == ['R3DParkHold.lua']

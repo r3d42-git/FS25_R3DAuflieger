@@ -1,12 +1,14 @@
-# Lizard R3D SK 30 + TD 20
+# TRIORD R3D SK 30 + TD 20
 
-**Dreiseiten-Sattelkipper und Tandem-Dolly für Farming Simulator 25 · V1.1.0.0 · PC und Mac · Einzelspieler**
+**Dreiseiten-Sattelkipper und Tandem-Dolly für Farming Simulator 25 · V1.2.0.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.1.0/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release v1.1.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.1.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.2.0/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release v1.2.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.2.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
-![R3D-trac mit dem Tandem-Dolly TD 20 und dem Dreiseiten-Sattelkipper SK 30](docs/images/Traktorzug.png)
+![R3D SK 30 mit TRIORD-Schild unter der großen Triquetta](docs/images/TRIORD.png)
 
-Mit dem neuen **R3D TD 20** kannst du den **R3D SK 30** auch am Traktor fahren. Der Dolly verbindet das Zugmaul mit dem Königszapfen des Aufliegers. An einer Sattelzugmaschine wie dem [R3D-truck](https://github.com/r3d42-git/FS25_R3DTruck) kuppelst du den SK 30 weiterhin direkt an.
+Im Shop findest du die Modelle unter **Marken → T → TRIORD**. Am SK 30 sitzt das rote Emaille-Schild auf beiden Seiten unter der optionalen Triquetta. Es bleibt auch bei „Ohne Aufdruck“ sichtbar. Am TD 20 sitzt es außen an beiden Holmen der Deichsel.
+
+Mit dem **R3D TD 20** kannst du den **R3D SK 30** auch am Traktor fahren. Der Dolly verbindet das Zugmaul mit dem Königszapfen des Aufliegers. An einer Sattelzugmaschine wie dem [R3D-truck](https://github.com/r3d42-git/FS25_R3DTruck) kuppelst du den SK 30 weiterhin direkt an.
 
 | Fahrzeug | Im Shop | Preis |
 | --- | --- | ---: |
@@ -15,9 +17,11 @@ Mit dem neuen **R3D TD 20** kannst du den **R3D SK 30** auch am Traktor fahren. 
 
 Beide Fahrzeuge stecken in **einer ZIP** und sind im Spiel einzeln kaufbar. Du brauchst keine weitere R3D-Mod. Die abgebildeten Zugfahrzeuge gehören nicht zum Paket.
 
+![R3D-trac mit dem Tandem-Dolly TD 20 und dem Dreiseiten-Sattelkipper SK 30](docs/images/Traktorzug.png)
+
 ## Installation
 
-1. Lade **FS25_R3DAuflieger.zip** aus dem [Release v1.1.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.1.0) herunter. Die von GitHub erzeugten Archive „Source code“ enthalten den Quellcode für Entwickler.
+1. Lade **FS25_R3DAuflieger.zip** aus dem [Release v1.2.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.2.0) herunter. Die von GitHub erzeugten Archive „Source code“ enthalten den Quellcode für Entwickler.
 2. Lege die ZIP bei beendetem Spiel ungeöffnet in den Ordner `mods` deines LS25-Profils. Ersetze eine frühere Version der Auflieger-ZIP.
 3. Aktiviere **R3D SK 30 + TD 20 · Tandem-Dolly** bei der Spielstandauswahl. Das Paket enthält Lua-Skripte und ist für Einzelspieler auf PC und Mac ausgelegt.
 
@@ -35,7 +39,7 @@ Beide Fahrzeuge stecken in **einer ZIP** und sind im Spiel einzeln kaufbar. Du b
 
 **Parken.** Bei stehendem Gespann und ausgeschaltetem Traktormotor hält der TD 20 automatisch die aktuelle Stellung am Zugmaul und am Sattel des SK 30. Du kannst also auch in einer Kurve parken. Beim Motorstart werden beide Gelenke wieder frei. Eine zusätzliche Taste ist dafür nicht nötig.
 
-**Lack und Reifen.** Für Rahmen und vier einzelne Kotflügel gibt es unabhängig voneinander je 13 Farben, für die Felgen fünf. Rahmen und Kotflügel sind ab Werk in R3D-Rahmenschwarz lackiert. Der Dolly bleibt ohne Aufdruck. Wähle am Dolly und am SK 30 dieselbe Reifengruppe, damit die Ladefläche waagerecht steht.
+**Lack und Reifen.** Für Rahmen und vier einzelne Kotflügel gibt es unabhängig voneinander je 13 Farben, für die Felgen fünf. Rahmen und Kotflügel sind ab Werk in R3D-Rahmenschwarz lackiert. Der Dolly trägt nur die beiden Schilder an der Deichsel. Wähle am Dolly und am SK 30 dieselbe Reifengruppe, damit die Ladefläche waagerecht steht.
 
 ## Der SK 30
 
@@ -77,7 +81,7 @@ Unter **Seitenaufdruck** wählst du die Beschriftung für beide Seiten. Sie kost
 
 | Auswahl im Shop | Ausführung | Aufpreis |
 | --- | --- | ---: |
-| Ohne Aufdruck | Unbeschriftete Bordwände ab Werk | 0 € |
+| Ohne Aufdruck | Nur das kleine TRIORD-Schild (Serie) | 0 € |
 | R3D SK 30 · Schwarz | Schwarzer Druck für helle Bordwände | 0 € |
 | R3D SK 30 · Weiß | Weißer Druck für dunkle Bordwände | 0 € |
 

@@ -16,6 +16,7 @@
     <File fileId="112" filename="$data/shared/detailLibrary/calibrated/calibratedPaint_normal.png" />
     <File fileId="113" filename="$data/shared/detailLibrary/calibrated/calibratedPaint_specular.png" />
     <File fileId="114" filename="r3dTD20Paint_vmask.png" />
+    <File fileId="115" filename="triordEmaille_diffuse.png" />
   </Files>
   <Materials>
     <Material name="fw_black" materialId="1" customShaderId="14">
@@ -165,6 +166,10 @@
     </Material>
     <Material name="fw_cabDark" materialId="24" diffuseColor="0.005 0.006 0.008 1" />
     <Material name="fw_cabAmberCup" materialId="25" diffuseColor="0.49 0.082 0.002 1" />
+    <Material name="triordEmaille" materialId="26" diffuseColor="1 1 1 1" specularColor="0.68 1 0">
+      <Texture fileId="115" />
+    </Material>
+    <Material name="triordNickel" materialId="27" diffuseColor="0.36 0.34 0.29 1" specularColor="0.75 1 0.72" />
   </Materials>
   <Shapes externalShapesFile="r3dTD20.i3d.shapes">
     
@@ -211,6 +216,8 @@
         <Shape name="Chassis_black" shapeId="6" nodeId="1006" materialIds="1" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
         <Shape name="Chassis_grey" shapeId="7" nodeId="1007" materialIds="7" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
         <Shape name="Chassis_panel" shapeId="8" nodeId="1008" materialIds="8" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="TRIORD_L" nodeId="3025" shapeId="33" materialIds="26 27" translation="0.3102 0.825 2.73" rotation="0.0000000 78.0593032 0" clipDistance="100" collision="false" castsShadows="false" receiveShadows="true" />
+        <Shape name="TRIORD_R" nodeId="3026" shapeId="33" materialIds="26 27" translation="-0.3102 0.825 2.73" rotation="0.0000000 -78.0593032 0" clipDistance="100" collision="false" castsShadows="false" receiveShadows="true" />
       </TransformGroup>
       <TransformGroup nodeId="3000" name="legs">
         <TransformGroup name="Feet" nodeId="8">

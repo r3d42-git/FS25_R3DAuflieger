@@ -16,6 +16,7 @@
     <File fileId="112" filename="$data/shared/detailLibrary/calibrated/calibratedPaint_normal.png" />
     <File fileId="113" filename="$data/shared/detailLibrary/calibrated/calibratedPaint_specular.png" />
     <File fileId="114" filename="r3dSKPaint_vmask.png" />
+    <File fileId="115" filename="triordEmaille_diffuse.png" />
   </Files>
   <Materials>
     <Material name="fw_black" materialId="1" customShaderId="14">
@@ -204,6 +205,10 @@
       <Normalmap fileId="8" />
       <Glossmap fileId="114" />
     </Material>
+    <Material name="triordEmaille" materialId="30" diffuseColor="1 1 1 1" specularColor="0.68 1 0">
+      <Texture fileId="115" />
+    </Material>
+    <Material name="triordNickel" materialId="31" diffuseColor="0.36 0.34 0.29 1" specularColor="0.75 1 0.72" />
   </Materials>
   <Shapes externalShapesFile="r3dSK30.i3d.shapes">
     
@@ -354,6 +359,7 @@
                     <Shape name="printLeft_printRed" shapeId="65" nodeId="1065" materialIds="28" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
                     <Shape name="printLeft_printWhite" shapeId="64" nodeId="3013" materialIds="29" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="false" />
                   </TransformGroup>
+                  <Shape name="TRIORD_L" nodeId="3047" shapeId="94" materialIds="30 31" translation="1.2341 1.82 2.924" rotation="0.0000000 90.0000000 0" clipDistance="100" collision="false" castsShadows="false" receiveShadows="true" />
                 </TransformGroup>
               </TransformGroup>
               <TransformGroup nodeId="3005" name="lockLeft" translation="1.271 1.584 0">
@@ -373,6 +379,7 @@
                     <Shape name="printRight_printRed" shapeId="67" nodeId="1067" materialIds="28" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
                     <Shape name="printRight_printWhite" shapeId="66" nodeId="3014" materialIds="29" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="false" />
                   </TransformGroup>
+                  <Shape name="TRIORD_R" nodeId="3048" shapeId="94" materialIds="30 31" translation="-1.2341 1.82 -2.924" rotation="0.0000000 -90.0000000 0" clipDistance="100" collision="false" castsShadows="false" receiveShadows="true" />
                 </TransformGroup>
               </TransformGroup>
               <TransformGroup nodeId="3007" name="lockRight" translation="-1.271 1.584 0">
