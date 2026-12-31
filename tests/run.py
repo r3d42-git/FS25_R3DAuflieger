@@ -13,15 +13,34 @@ PACKAGE = ROOT / 'build' / 'FS25_R3DAuflieger.zip'
 def run():
     with ZipFile(PACKAGE) as z:
         names = {p.name for p in (ROOT / 'mod').iterdir() if not p.name.startswith('.')}
-        assert len(z.namelist()) == len(names) == 9 and set(z.namelist()) == names
+        assert len(z.namelist()) == len(names) == 16 and set(z.namelist()) == names
         for name in names:
             assert z.read(name) == (ROOT / 'mod' / name).read_bytes(), name
             if name.endswith('.dds'):
                 assert z.read(name).startswith(b'DDS ')
         desc = ET.fromstring(z.read('modDesc.xml'))
         assert desc.findtext('author') == 'R3D42'
-        assert desc.findtext('version') == '1.0.1.0'
+        assert desc.findtext('version') == '1.1.0.0'
         assert desc.find('multiplayer').get('supported') == 'false'
+        assert [x.get('xmlFilename') for x in desc.find('storeItems')] == ['r3dSK30.xml','r3dTD20.xml']
+        assert [x.get('filename') for x in desc.find('extraSourceFiles')] == ['R3DParkHold.lua']
+        assert {n for n in names if n.endswith('.lua')} == {'R3DSideHold.lua','R3DParkHold.lua'}
+        for name in ('R3DSideHold.lua','R3DParkHold.lua'):
+            assert all(key not in z.read(name) for key in (b'print(', b'Logging.', b'WheelPhysics', b'getWheelShapeAxleSpeed'))
+        assert b'addImpulse' not in z.read('R3DParkHold.lua')
+        td = ET.fromstring(z.read('r3dTD20.xml'))
+        assert td.get('type')=='dolly' and td.findtext('storeData/name')=='R3D TD 20'
+        assert td.findtext('storeData/price')=='21500' and td.findtext('storeData/category')=='misc'
+        assert td.findtext('storeData/image') in names
+        dolly_scene = ET.fromstring(z.read(td.findtext('base/filename')))
+        assert dolly_scene.find('Shapes').get('externalShapesFile') in names
+        assert {f.get('filename').replace('.png','.dds') for f in dolly_scene.find('Files')
+                if not f.get('filename').startswith('$data/')} <= names
+        assert td.find('attachable/inputAttacherJoints/inputAttacherJoint').get('jointType')=='trailer'
+        assert td.find('attacherJoints/attacherJoint').get('jointType')=='semitrailer'
+        assert len(td.findall('connectionHoses/hose'))==5 and len(td.findall('connectionHoses/target'))==4
+        for group,count in [('baseColor',13),('designColor',13),('rimColor',5)]:
+            assert len(td.findall(f'{group}Configurations/{group}Configuration'))==count
         kind = desc.find('vehicleTypes/type')
         spec = desc.find('specializations/specialization')
         assert kind.get('parent') == 'trailer'
@@ -59,6 +78,11 @@ def run():
                 assert red.get('name') not in active
         wheels = v.findall('wheels/wheelConfigurations/wheelConfiguration')
         assert [w.get('brand') for w in wheels] == ['CONTINENTAL','MICHELIN','BKT','ALLIANCE']
+        for left,right in zip(wheels,td.find('wheels/wheelConfigurations'),strict=True):
+            assert left.attrib==right.attrib
+            assert len(right.find('wheels'))==4
+            for a,b in zip(left.find('wheels'),right.find('wheels'),strict=True):
+                assert a.attrib==b.attrib
         for w in wheels:
             assert [p.get('repr') for p in w.findall('wheels/wheel/physics')] == [
                 'wheel1Left','wheel1Right','wheel2Left','wheel2Right']
@@ -94,9 +118,12 @@ def run():
             script = Path(temp) / 'R3DSideHold.lua'
             assert spec.get('filename') == script.name
             script.write_bytes(z.read(script.name))
-            result = json.loads(subprocess.check_output(['lua', ROOT/'tests/check_side_hold.lua', script]))
+            result = json.loads(subprocess.check_output(['lua', ROOT/'tests/check_side_hold.lua', script, 'quiet']))
             assert result['simulated_runs'] == 12
-    print('OK: ZIP, three print options, two bodies, four tire sets, three tip sides and twelve Lua simulations')
+            parking = Path(temp)/'R3DParkHold.lua'
+            parking.write_bytes(z.read(parking.name))
+            subprocess.run(['lua', ROOT/'tests/check_park_hold.lua',parking],check=True)
+    print('OK: ZIP, TD 20 couplings and parking, SK 30, three print options, two bodies, four tire sets, three tip sides and twelve Lua simulations')
 
 
 if __name__ == '__main__':

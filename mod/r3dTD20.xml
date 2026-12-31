@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vehicle type="dolly">
+  <annotation>R3D TD 20 | R3D42 | LS25</annotation>
+  <storeData>
+    <name>R3D TD 20</name>
+    <specs>
+      <combination filterCategory="trailersSemi" />
+    </specs>
+    <functions>
+      <function>$l10n_function_dolly</function>
+    </functions>
+    <image>storeTD20.dds</image>
+    <price>21500</price>
+    <lifetime>600</lifetime>
+    <rotation>0</rotation>
+    <brand>LIZARD</brand>
+    <category>misc</category>
+  </storeData>
+  <base>
+    <typeDesc>$l10n_typeDesc_trailer</typeDesc>
+    <filename>r3dTD20.i3d</filename>
+    <size width="2.56" length="5.74" height="1.25" lengthOffset="1.18" />
+    <components>
+      <component centerOfMass="0 .60 .38" solverIterationCount="15" mass="3200" inertiaScale="1 1.3 4" />
+    </components>
+    <schemaOverlay attacherJointPosition="0 0" name="IMPLEMENT" />
+    <mapHotspot type="TOOL_TRAILED" />
+  </base>
+  <wheels>
+    <rimMaterial materialTemplateName="RIM_DEFAULT" />
+    <wheelConfigurations>
+      <wheelConfiguration name="Hybrid HD3 315/80 R22.5" price="0" brand="CONTINENTAL" saveId="CONTINENTAL_4X2">
+        <objectChange node="legs" translationActive="0 0 0" />
+        <wheels>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="-0.03" repr="wheel1Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="-0.03" repr="wheel1Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="-0.03" repr="wheel2Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="-0.03" repr="wheel2Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+        </wheels>
+        <shopOffset translation="0 0 0" rotation="0 0 0" />
+      </wheelConfiguration>
+      <wheelConfiguration name="Agrar · XM47 405/70 R20 + 3 Zoll" price="0" brand="MICHELIN" saveId="MICHELIN_XM47_405">
+        <objectChange node="legs" translationActive="0 -0.07619999999999999 0" />
+        <wheels>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0656" repr="wheel1Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0656" repr="wheel1Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0656" repr="wheel2Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0656" repr="wheel2Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <shopOffset translation="0 0.07619999999999999 0" rotation="0 0 0" />
+      </wheelConfiguration>
+      <wheelConfiguration name="Agrar · RIDEMAX FL 693 M 500/45 R22.5 + 3 Zoll" price="0" brand="BKT" saveId="BKT_FL693M_500">
+        <objectChange node="legs" translationActive="0 -0.07619999999999999 0" />
+        <wheels>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0904" repr="wheel1Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0904" repr="wheel1Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0904" repr="wheel2Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.25" yOffset="-0.0904" repr="wheel2Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <shopOffset translation="0 0.07619999999999999 0" rotation="0 0 0" />
+      </wheelConfiguration>
+      <wheelConfiguration name="Agrar · 398 MPT 445/65 R22.5 + 3 Zoll" price="0" brand="ALLIANCE" saveId="ALLIANCE_398_445">
+        <objectChange node="legs" translationActive="0 -0.07619999999999999 0" />
+        <wheels>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.24" yOffset="-0.0402" repr="wheel1Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.24" yOffset="-0.0402" repr="wheel1Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.24" yOffset="-0.0402" repr="wheel2Left" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics xOffset="0.24" yOffset="-0.0402" repr="wheel2Right" rotSpeed="0" restLoad=".72" forcePointRatio="0.15" autoHoldBrakeFactor="1.5" initialCompression="10" suspTravel="0.07" spring="125" damper="50" frictionScale="2.0" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <shopOffset translation="0 0.07619999999999999 0" rotation="0 0 0" />
+      </wheelConfiguration>
+    </wheelConfigurations>
+  </wheels>
+  <attachable>
+    <inputAttacherJoints>
+      <inputAttacherJoint node="drawbarEye" jointType="trailer" attacherHeight="0.825" />
+    </inputAttacherJoints>
+    <support animationName="moveSupport" />
+    <brakeForce force="1.1" />
+  </attachable>
+  <connectionHoses>
+    <hose node="feed_airDoubleRed" inputAttacherJointIndices="1" type="airDoubleRed" length="1.36" diameter="0.015" isTwoPointHose="true" straighteningFactor=".35" outgoingAdapter="DEFAULT" socket="air_red" />
+    <hose node="feed_airDoubleYellow" inputAttacherJointIndices="1" type="airDoubleYellow" length="1.36" diameter="0.015" isTwoPointHose="true" straighteningFactor=".35" outgoingAdapter="DEFAULT" socket="air_yellow" />
+    <hose node="feed_electric" inputAttacherJointIndices="1" type="electric" length="1.36" diameter="0.009" isTwoPointHose="true" straighteningFactor=".35" outgoingAdapter="DEFAULT" />
+    <hose node="feed_hydraulicIn" inputAttacherJointIndices="1" type="hydraulicIn" length="1.36" diameter="0.015" isTwoPointHose="true" straighteningFactor=".35" outgoingAdapter="DEFAULT" />
+    <hose node="feed_hydraulicOut" inputAttacherJointIndices="1" type="hydraulicOut" length="1.36" diameter="0.015" isTwoPointHose="true" straighteningFactor=".35" outgoingAdapter="DEFAULT" />
+    <target type="airDoubleRed" node="airDoubleRed" socket="air_red" attacherJointIndices="1" />
+    <target type="airDoubleYellow" node="airDoubleYellow" socket="air_yellow" attacherJointIndices="1" />
+    <target type="electric" node="electric01" socket="electric_metal" attacherJointIndices="1" />
+    <target type="electric" node="electric02" socket="electric_metal" attacherJointIndices="1" />
+  </connectionHoses>
+  <attacherJoints>
+    <attacherJoint node="fifthWheel" jointType="semitrailer" allowsLowering="false" allowsJointLimitMovement="false" lowerRotLimit="0 65 10" enableCollision="false">
+      <schema position="1 0" rotation="0" invertX="false" />
+    </attacherJoint>
+    <sounds>
+      <attach template="attach01" linkNode="0&gt;" />
+    </sounds>
+  </attacherJoints>
+  <lights>
+    <defaultLights>
+      <defaultLight node="Tail" uvSlotIndex="1" intensity="2.5" lightTypes="0 3" />
+    </defaultLights>
+    <brakeLights>
+      <brakeLight node="Brake" uvSlotIndex="1" intensity="4.8" />
+    </brakeLights>
+    <reverseLights>
+      <reverseLight node="Reverse" uvSlotIndex="1" intensity="4" />
+    </reverseLights>
+    <turnLights>
+      <turnLightLeft node="BlinkLeft" uvSlotIndex="1" intensity="6" />
+      <turnLightRight node="BlinkRight" uvSlotIndex="1" intensity="6" />
+    </turnLights>
+    <realLights>
+      <high>
+        <light node="spotTail" lightTypes="0 3" />
+        <brakeLight node="spotBrake" />
+        <reverseLight node="spotReverse" />
+        <turnLightLeft node="spotBlinkLeft" />
+        <turnLightRight node="spotBlinkRight" />
+      </high>
+    </realLights>
+  </lights>
+  <licensePlates>
+    <licensePlate node="plate" position="BACK" preferedType="ELONGATED" placementArea="0.08 0.28 0.08 0.28" />
+  </licensePlates>
+  <animations>
+    <animation name="moveSupport">
+      <part node="Feet" startTime="0" endTime="1.6" startTrans="0 0.39 0" endTrans="0 0 0" />
+      <sound template="clackVar2" startTime="1.57" direction="1" />
+    </animation>
+  </animations>
+  <ai>
+    <allowTurnBackward value="false" />
+    <agentAttachment jointNode="drawbarEye" rotCenterWheelIndices="1 2 3 4" width="2.56" height="1.25" length="5.74" lengthOffset="0" />
+  </ai>
+  <baseColorConfigurations title="$l10n_r3dTDFenders" useDefaultColors="false">
+    <baseColorConfiguration color="0.043 0.051 0.062" name="$l10n_r3dTruckBlack" isDefault="true" />
+    <baseColorConfiguration color="0.84 0.816 0.748" name="$l10n_ui_colorBeige" />
+    <baseColorConfiguration color="SHARED_RED1" name="$l10n_ui_colorRed" />
+    <baseColorConfiguration color="SHARED_REDCRIMSON" name="$l10n_ui_colorRedCrimson" />
+    <baseColorConfiguration color="MERCEDES_UNIMOG_ORANGE" name="$l10n_ui_colorOrange" />
+    <baseColorConfiguration color="SHARED_BLUE1" name="$l10n_ui_colorBlueNavy" />
+    <baseColorConfiguration color="BUEHRER_GREEN1" name="$l10n_ui_colorGreen" />
+    <baseColorConfiguration color="LIZARD_OLIVE1" name="$l10n_ui_colorGreenOlive" />
+    <baseColorConfiguration color="SHARED_YELLOW1" name="$l10n_ui_colorYellow" />
+    <baseColorConfiguration color="SHARED_SILVER" name="$l10n_ui_colorSilver" />
+    <baseColorConfiguration color="SHARED_GREYDARK" name="$l10n_ui_colorGreyDark" />
+    <baseColorConfiguration color="SHARED_BLACKJET" name="$l10n_ui_colorBlackJet" />
+    <baseColorConfiguration color="SHARED_WHITE2" name="$l10n_ui_colorWhite" />
+    <material materialSlotName="fw_panel" materialTemplateUseColorOnly="true" />
+  </baseColorConfigurations>
+  <designColorConfigurations title="$l10n_r3dFrame" useDefaultColors="false">
+    <designColorConfiguration color="0.043 0.051 0.062" name="$l10n_r3dTruckBlack" isDefault="true" />
+    <designColorConfiguration color="0.84 0.816 0.748" name="$l10n_ui_colorBeige" />
+    <designColorConfiguration color="SHARED_RED1" name="$l10n_ui_colorRed" />
+    <designColorConfiguration color="SHARED_REDCRIMSON" name="$l10n_ui_colorRedCrimson" />
+    <designColorConfiguration color="MERCEDES_UNIMOG_ORANGE" name="$l10n_ui_colorOrange" />
+    <designColorConfiguration color="SHARED_BLUE1" name="$l10n_ui_colorBlueNavy" />
+    <designColorConfiguration color="BUEHRER_GREEN1" name="$l10n_ui_colorGreen" />
+    <designColorConfiguration color="LIZARD_OLIVE1" name="$l10n_ui_colorGreenOlive" />
+    <designColorConfiguration color="SHARED_YELLOW1" name="$l10n_ui_colorYellow" />
+    <designColorConfiguration color="SHARED_SILVER" name="$l10n_ui_colorSilver" />
+    <designColorConfiguration color="SHARED_GREYDARK" name="$l10n_ui_colorGreyDark" />
+    <designColorConfiguration color="SHARED_BLACKJET" name="$l10n_ui_colorBlackJet" />
+    <designColorConfiguration color="SHARED_WHITE2" name="$l10n_ui_colorWhite" />
+    <material materialSlotName="fw_frame" materialTemplateUseColorOnly="true" />
+  </designColorConfigurations>
+  <rimColorConfigurations useDefaultColors="false">
+    <rimColorConfiguration materialTemplateName="RIM_DEFAULT" />
+    <rimColorConfiguration materialTemplateName="SHARED_RED1" />
+    <rimColorConfiguration materialTemplateName="SHARED_REDCRIMSON" />
+    <rimColorConfiguration materialTemplateName="RIM_CONFIGURATION_WHITE" />
+    <rimColorConfiguration materialTemplateName="RIM_CONFIGURATION_BLACK" />
+  </rimColorConfigurations>
+  <foliageBending>
+    <bendingNode wheelIndices="1 2 3 4" minZ="-1.55" maxZ="1.55" yOffset=".5" />
+  </foliageBending>
+  <wearable wearDuration="480" workMultiplier="5" fieldMultiplier="2" />
+  <washable dirtDuration="90" washDuration="1" workMultiplier="3" fieldMultiplier="3.5" />
+  <i3dMappings>
+    <i3dMapping id="BlinkLeft" node="0&gt;7" />
+    <i3dMapping id="BlinkRight" node="0&gt;8" />
+    <i3dMapping id="Brake" node="0&gt;6" />
+    <i3dMapping id="Feet" node="0&gt;1|0" />
+    <i3dMapping id="Reverse" node="0&gt;9" />
+    <i3dMapping id="Tail" node="0&gt;5" />
+    <i3dMapping id="airDoubleRed" node="0&gt;20" />
+    <i3dMapping id="airDoubleYellow" node="0&gt;21" />
+    <i3dMapping id="drawbarEye" node="0&gt;14" />
+    <i3dMapping id="electric01" node="0&gt;22" />
+    <i3dMapping id="electric02" node="0&gt;23" />
+    <i3dMapping id="feed_airDoubleRed" node="0&gt;15" />
+    <i3dMapping id="feed_airDoubleYellow" node="0&gt;16" />
+    <i3dMapping id="feed_electric" node="0&gt;17" />
+    <i3dMapping id="feed_hydraulicIn" node="0&gt;18" />
+    <i3dMapping id="feed_hydraulicOut" node="0&gt;19" />
+    <i3dMapping id="fifthWheel" node="0&gt;24" />
+    <i3dMapping id="legs" node="0&gt;1" />
+    <i3dMapping id="plate" node="0&gt;30" />
+    <i3dMapping id="spotBlinkLeft" node="0&gt;28" />
+    <i3dMapping id="spotBlinkRight" node="0&gt;29" />
+    <i3dMapping id="spotBrake" node="0&gt;26" />
+    <i3dMapping id="spotReverse" node="0&gt;27" />
+    <i3dMapping id="spotTail" node="0&gt;25" />
+    <i3dMapping id="wheel1Left" node="0&gt;10" />
+    <i3dMapping id="wheel1Right" node="0&gt;11" />
+    <i3dMapping id="wheel2Left" node="0&gt;12" />
+    <i3dMapping id="wheel2Right" node="0&gt;13" />
+  </i3dMappings>
+</vehicle>

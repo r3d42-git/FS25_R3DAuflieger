@@ -26,7 +26,7 @@ def build():
         if path.suffix in {".xml", ".i3d"}:
             ET.fromstring(files[name.as_posix()])
     desc = ET.fromstring(files["modDesc.xml"])
-    for node in desc.findall("specializations/specialization"):
+    for node in desc.findall("specializations/specialization") + desc.findall("extraSourceFiles/sourceFile"):
         if node.attrib["filename"] not in files:
             raise ValueError(node.attrib["filename"])
     for item in desc.findall("storeItems/storeItem"):

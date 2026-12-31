@@ -103,11 +103,14 @@ for _,pivot in ipairs({true,false}) do
             end
             assert(calls>before and math.abs(b.offset)<.002)
             assert(b.r3dSideHold and observed>0)
-            close(b.r3dSideHold.maxAxle,observed)
-            close(b.r3dSideHold.maxPin,pivot and 0 or b.r3dSideHold.maxAxle)
+            if arg[2]~="quiet" then
+                close(b.r3dSideHold.maxAxle,observed)
+                close(b.r3dSideHold.maxPin,pivot and 0 or b.r3dSideHold.maxAxle)
+            end
             b.spec_trailer.currentTipSideIndex=nil
             events.onEndTipping(b)
-            assert(lines[#lines]:find(side==2 and "left closed" or "right closed"))
+            if arg[2]=="quiet" then assert(#lines==0)
+            else assert(lines[#lines]:find(side==2 and "left closed" or "right closed")) end
             if turntable then assert(lines[#lines]:find("R3D " .. arg[2]:upper())) end
             if drawbar then assert(lines[#lines]:find("R3D " .. arg[2]:upper())) end
             assert(not b.r3dSideHold)

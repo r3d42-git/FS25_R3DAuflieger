@@ -1,24 +1,47 @@
-# Lizard R3D SK 30
+# Lizard R3D SK 30 + TD 20
 
-**Dreiseiten-Sattelkipper für Farming Simulator 25 · V1.0.1.0 · PC und Mac · Einzelspieler**
+**Dreiseiten-Sattelkipper und Tandem-Dolly für Farming Simulator 25 · V1.1.0.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.0.1/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release v1.0.1](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.0.1) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.1.0/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release v1.1.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.1.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
-![R3D SK 30 mit schwarzer Triquetta, Schriftzug und roter Linie auf cremefarbenen Bordwänden](docs/images/Seitenaufdruck.png)
+![R3D-trac mit dem Tandem-Dolly TD 20 und dem Dreiseiten-Sattelkipper SK 30](docs/images/Traktorzug.png)
 
-Am schmalen Gitter bleibst du parallel zur Abladestelle stehen und kippst zur Seite. Am Fahrsilo entlädst du nach hinten. Der R3D SK 30 hat zwei Achsen, eine 8,40 m lange Ladefläche und klassische Pendelbordwände. Rahmen, Rückleuchten und Reifen passen zum [R3D-truck](https://github.com/r3d42-git/FS25_R3DTruck).
+Mit dem neuen **R3D TD 20** kannst du den **R3D SK 30** auch am Traktor fahren. Der Dolly verbindet das Zugmaul mit dem Königszapfen des Aufliegers. An einer Sattelzugmaschine wie dem [R3D-truck](https://github.com/r3d42-git/FS25_R3DTruck) kuppelst du den SK 30 weiterhin direkt an.
 
-**Ab 39.500 € · 30.000 oder 40.000 l · Kippseiten links, rechts und hinten**
+| Fahrzeug | Im Shop | Preis |
+| --- | --- | ---: |
+| SK 30 · Dreiseiten-Sattelkipper mit 30.000 oder 40.000 l | Sattelauflieger | ab 39.500 € |
+| TD 20 · Tandem-Dolly für Traktoren mit Zugmaul | Diverses | 21.500 € |
 
-Neu in **V1.0.1.0** ist der [Seitenaufdruck](#seitenaufdruck). Du kannst im Shop zwischen Schwarz, Weiß und der bisherigen Ausführung ohne Aufdruck wählen.
+Beide Fahrzeuge stecken in **einer ZIP** und sind im Spiel einzeln kaufbar. Du brauchst keine weitere R3D-Mod. Die abgebildeten Zugfahrzeuge gehören nicht zum Paket.
 
 ## Installation
 
-1. Lade **FS25_R3DAuflieger.zip** aus dem [Release v1.0.1](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.0.1) herunter. Die von GitHub erzeugten Archive „Source code“ enthalten den Quellcode für Entwickler.
-2. Lege die ZIP ungeöffnet in den Ordner `mods` deines LS25-Profils. Behalte nur eine Version des SK 30 im Ordner.
-3. Aktiviere **R3D SK 30 · Dreiseitenkipper** bei der Spielstandauswahl. Im Shop findest du den **Lizard R3D SK 30** bei den Sattelaufliegern.
+1. Lade **FS25_R3DAuflieger.zip** aus dem [Release v1.1.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.1.0) herunter. Die von GitHub erzeugten Archive „Source code“ enthalten den Quellcode für Entwickler.
+2. Lege die ZIP bei beendetem Spiel ungeöffnet in den Ordner `mods` deines LS25-Profils. Ersetze eine frühere Version der Auflieger-ZIP.
+3. Aktiviere **R3D SK 30 + TD 20 · Tandem-Dolly** bei der Spielstandauswahl. Das Paket enthält Lua-Skripte und ist für Einzelspieler auf PC und Mac ausgelegt.
 
-Das Grundspiel und eine passende Sattelzugmaschine genügen. Der R3D-truck ist separat erhältlich. Die Mod enthält ein Lua-Skript und ist für Einzelspieler auf PC und Mac ausgelegt.
+## Mit dem TD 20 am Traktor
+
+![TD 20 mit schwarzen Einzelkotflügeln, Zugöse und ausgefahrener Stütze](docs/images/Dolly.png)
+
+1. Wähle am Traktor das normale Zugmaul für die Zugöse. Die K80-Kupplung passt hier nicht. Beim Ankuppeln fährt die Stütze am Dolly ein.
+2. Fahre mit der Sattelplatte rückwärts unter den SK 30 und kupple den Königszapfen ein. Wähle zum Entladen den SK 30 aus.
+3. Möchtest du das Gespann trennen, stelle zuerst den Auflieger ab und löse danach den Dolly vom Traktor.
+
+| Deichsel und Anschlüsse | Sattelplatte und Heck |
+| --- | --- |
+| ![Zugöse und Anschlüsse für Luft, Strom und Hydraulik](docs/images/Deichsel.png) | ![Sattelplatte über den beiden Dolly-Achsen](docs/images/Sattel.png) |
+
+**Parken.** Bei stehendem Gespann und ausgeschaltetem Traktormotor hält der TD 20 automatisch die aktuelle Stellung am Zugmaul und am Sattel des SK 30. Du kannst also auch in einer Kurve parken. Beim Motorstart werden beide Gelenke wieder frei. Eine zusätzliche Taste ist dafür nicht nötig.
+
+**Lack und Reifen.** Für Rahmen und vier einzelne Kotflügel gibt es unabhängig voneinander je 13 Farben, für die Felgen fünf. Rahmen und Kotflügel sind ab Werk in R3D-Rahmenschwarz lackiert. Der Dolly bleibt ohne Aufdruck. Wähle am Dolly und am SK 30 dieselbe Reifengruppe, damit die Ladefläche waagerecht steht.
+
+## Der SK 30
+
+![SK 30 mit schwarzer Triquetta, Schriftzug und roter Linie auf cremefarbenen Bordwänden](docs/images/Seitenaufdruck.png)
+
+Die 8,40 m lange Ladefläche kippt nach hinten, links oder rechts. Am schmalen Gitter kannst du parallel zur Abladestelle stehen bleiben und zur Seite abladen.
 
 ## Zwei Aufbauhöhen
 
@@ -42,11 +65,11 @@ Die Verriegelung löst sich unten. Die Bordwand pendelt um die obere Kante der G
 | BKT | RIDEMAX FL 693 M | 500/45 R22.5 | Agrar, +3 Zoll |
 | Alliance | 398 MPT | 445/65 R22.5 | Agrar, +3 Zoll |
 
-Alle vier Reifensätze sind ohne Aufpreis wählbar. Wähle am R3D-truck und am Auflieger möglichst denselben Satz. Die Agrarbereifung hebt das Fahrgestell um 7,62 cm an.
+Am SK 30 und am TD 20 sind alle vier Reifensätze ohne Aufpreis wählbar. Auch am R3D-truck empfiehlt sich die zum Auflieger passende Bereifung. Die Agrarbereifung hebt das Fahrgestell um 7,62 cm an.
 
 ![Serienrahmen in R3D-Schwarz und roter Rahmen bei gleichen Bordwänden und Felgen](docs/images/Rahmenfarben.png)
 
-Für die **Bordwände** stehen zwölf Farben zur Wahl. Beim **Rahmen** kommt das voreingestellte R3D-Rahmenschwarz hinzu. Kotflügel und Kipprahmen folgen der Rahmenfarbe. Die **Felgen** haben fünf eigene Farboptionen. Für den klassischen Look wählst du cremefarbene Wände, einen roten Rahmen und rote Felgen.
+Für die **Bordwände des SK 30** stehen zwölf Farben zur Wahl. Beim **Rahmen** kommt das voreingestellte R3D-Rahmenschwarz hinzu. Kotflügel und Kipprahmen folgen der Rahmenfarbe. Die **Felgen** haben fünf eigene Farboptionen. Für den klassischen Look wählst du cremefarbene Wände, einen roten Rahmen und rote Felgen.
 
 ## Seitenaufdruck
 
@@ -68,7 +91,7 @@ Die Farbwahl gilt für die Triquetta und den Schriftzug **R3D SK 30**. Die Linie
 
 Der SK 30 nimmt lose Früchte und andere Schüttgüter der LS25-Kategorie `BULK` auf, etwa Weizen, Mais, Kartoffeln und Zuckerrüben. Bei Sonderfrüchten entscheidet die Zuordnung der Karte. Ballen und Paletten brauchen einen anderen Anhänger.
 
-1. Fahre mit der Sattelzugmaschine rückwärts unter den Königszapfen und kupple an. Die Stützen fahren ein.
+1. Fahre mit der Sattelzugmaschine oder dem angekuppelten Dolly rückwärts unter den Königszapfen und kupple an. Die Stützen fahren ein.
 2. Wähle den Auflieger aus. Wechsle bei vollständig abgesenkter Pritsche mit **U** zwischen hinten, links und rechts. Das geht auch bei leerem Aufbau. Bei eigener Tastenbelegung gilt die Anzeige im Hilfemenü.
 3. Stelle die gewählte Kante über das Gitter. Achte auf freien Platz für die schwingende Wand und auf die Höhe unter Dächern. Starte das Abladen über die eingeblendete Aktion.
 4. Der Schüttstrom setzt sanft ein und wird breiter. Warte vor dem nächsten Seitenwechsel, bis die Pritsche wieder unten und die Wand verriegelt ist.
@@ -81,11 +104,11 @@ Der KI-Helfer entlädt nach hinten. Die seitlichen Kippseiten bedienst du selbst
 
 ## Mitwirkende und Lizenz
 
-Modell, Aufbau, Animationen, Skript und Abstimmung von **R3D42**. Die Abbildungen sind Studioansichten. Räder, Shader und weitere Grundspielressourcen lädt LS25 über Verweise aus der Spielinstallation.
+Modell, Aufbau, Animationen, Skripte und Abstimmung von **R3D42**. Die Abbildungen sind Studioansichten. Räder, Shader und weitere Grundspielressourcen lädt LS25 über Verweise aus der Spielinstallation.
 
 Kostenlose, inoffizielle Mod für Farming Simulator 25. GIANTS Software ist weder Herausgeber noch für diese Mod verantwortlich. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
 
-Der eigene Quellcode von R3D42 einschließlich Lua-Skript, Python-Modellquellen, Build-Skript und Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Inhalte von GIANTS Software und sonstigen Dritten bleiben von dieser Freigabe ausgenommen.
+Der eigene Quellcode von R3D42 einschließlich Lua-Skripten, Python-Modellquellen, Build-Skript und Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Inhalte von GIANTS Software und sonstigen Dritten bleiben von dieser Freigabe ausgenommen.
 
 ## Für Entwickler
 
@@ -96,7 +119,7 @@ python3 build.py
 python3 tests/run.py
 ```
 
-Der Build erzeugt `build/FS25_R3DAuflieger.zip`. Die Tests prüfen die gepackten Dateien, alle drei Aufdruckoptionen, beide Aufbauhöhen, die vier Radsätze, den Schüttbeginn auf allen drei Seiten und das Lua-Skript in zwölf simulierten Absenkvorgängen.
+Der Build erzeugt `build/FS25_R3DAuflieger.zip`. Die Tests prüfen die gepackten Dateien, alle drei Aufdruckoptionen, beide Aufbauhöhen, die vier Radsätze, den Schüttbeginn auf allen drei Seiten und den Seitenhalt in zwölf simulierten Absenkvorgängen. Für den TD 20 prüfen sie beide Kupplungen, die Parkstellung und die Freigabe bei Motorstart und beim Wechsel des Gespanns.
 
 Die [Modellquellen](model) erzeugen mit Blender 5.3 eine bearbeitbare Studie des Aufliegers mit ausgefahrenen Stützen. Die Sammlungen für den Aufsatz beginnen mit `Top` und sind zunächst ausgeblendet. Die Räder stammen im Spiel aus dem Grundspiel und fehlen in der Studie.
 
@@ -106,4 +129,10 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P model/ge
 
 Mit dem Zusatz `-- black` oder `-- white` am Ende des Blender-Befehls wird die Studie mit schwarzer Schrift auf Creme oder mit weißer Schrift auf tiefschwarzen Bordwänden erzeugt. Ohne Zusatz sind die Sammlungen `printLeft` und `printRight` ausgeblendet.
 
-Die Studie liegt anschließend unter `build/R3D-SK30.blend`. Änderungen daran müssen separat in das Spielmodell übertragen werden. Der ZIP-Bau verwendet die fertige I3D im Ordner `mod`.
+Die Studie liegt anschließend unter `build/R3D-SK30.blend`. Änderungen daran müssen separat in das Spielmodell übertragen werden. Der ZIP-Bau verwendet die fertigen I3D-Dateien im Ordner `mod`.
+
+Die zweite Studie zeigt den TD 20 mit ausgefahrener Stütze und einzeln bearbeitbarer Sattelplatte. Der folgende Befehl erzeugt `build/R3D-TD20.blend`, ebenfalls ohne Grundspielräder.
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P model/generate_dolly.py
+```

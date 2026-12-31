@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <modDesc descVersion="105">
   <author>R3D42</author>
-  <version>1.0.1.0</version>
+  <version>1.1.0.0</version>
   <title>
-    <de>R3D SK 30 · Dreiseitenkipper</de>
-    <en>R3D SK 30 · Three-way tipper</en>
+    <de>R3D SK 30 + TD 20 · Tandem-Dolly</de>
+    <en>R3D SK 30 + TD 20 · Tandem dolly</en>
   </title>
   <description>
-    <de>Zweiachsiger Sattelkipper für den R3D-truck. 30.000 l oder 40.000 l mit festem 50-cm-Aufsatz.</de>
-    <en>Twin-axle semi-trailer for the R3D-truck. 30,000 l or 40,000 l with fixed 50 cm extensions.</en>
+    <de>Zweiachsiger Sattelkipper für den R3D-truck. 30.000 l oder 40.000 l mit festem 50-cm-Aufsatz. Mit dem separat kaufbaren R3D TD 20 passt der SK 30 auch an Traktoren mit Zugmaul.</de>
+    <en>Twin-axle semi-trailer for the R3D-truck. 30,000 l or 40,000 l with fixed 50 cm extensions. The separately purchasable R3D TD 20 connects the SK 30 to tractors with a pin hitch.</en>
   </description>
   <iconFilename>icon.dds</iconFilename>
   <multiplayer supported="false" />
@@ -53,6 +53,10 @@
       <de>R3D-Rahmenschwarz</de>
       <en>R3D chassis black</en>
     </text>
+    <text name="r3dTDFenders">
+      <de>Kotflügel</de>
+      <en>Mudguards</en>
+    </text>
   </l10n>
   <specializations>
     <specialization name="r3dSideHold" className="R3DSideHold" filename="R3DSideHold.lua" />
@@ -64,5 +68,9 @@
   </vehicleTypes>
   <storeItems>
     <storeItem xmlFilename="r3dSK30.xml" />
+    <storeItem xmlFilename="r3dTD20.xml" />
   </storeItems>
+  <extraSourceFiles>
+    <sourceFile filename="R3DParkHold.lua" />
+  </extraSourceFiles>
 </modDesc>
