@@ -19,6 +19,7 @@ def run():
             if name.endswith('.dds'):
                 assert z.read(name).startswith(b'DDS ')
         desc = ET.fromstring(z.read('modDesc.xml'))
+        assert desc.findtext('author') == 'R3D42'
         assert desc.findtext('version') == '1.0.0.0'
         assert desc.find('multiplayer').get('supported') == 'false'
         kind = desc.find('vehicleTypes/type')

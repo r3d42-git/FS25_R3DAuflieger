@@ -61,11 +61,11 @@ Der KI-Helfer entlädt nach hinten. Die seitlichen Kippseiten bedienst du selbst
 
 ## Mitwirkende und Lizenz
 
-Modell, Aufbau, Animationen, Skript und Abstimmung von **R3D**. Die Abbildungen sind Studioansichten. Räder, Shader und weitere Grundspielressourcen lädt LS25 über Verweise aus der Spielinstallation.
+Modell, Aufbau, Animationen, Skript und Abstimmung von **R3D42**. Die Abbildungen sind Studioansichten. Räder, Shader und weitere Grundspielressourcen lädt LS25 über Verweise aus der Spielinstallation.
 
 Kostenlose, inoffizielle Mod für Farming Simulator 25. GIANTS Software ist weder Herausgeber noch für diese Mod verantwortlich. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
 
-Der eigene Quellcode von R3D einschließlich Lua-Skript, Python-Modellquellen, Build-Skript und Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Inhalte von GIANTS Software und sonstigen Dritten bleiben von dieser Freigabe ausgenommen.
+Der eigene Quellcode von R3D42 einschließlich Lua-Skript, Python-Modellquellen, Build-Skript und Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Inhalte von GIANTS Software und sonstigen Dritten bleiben von dieser Freigabe ausgenommen.
 
 ## Für Entwickler
 
