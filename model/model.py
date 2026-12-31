@@ -11,6 +11,7 @@ from mechanics import CATCH, COLLISIONS, EYE, RAM, STAGES, PINS, SEAT
 import box_body
 import chassis
 import rear
+import side_print
 COLORS.update(panel=(.84,.816,.748), frame=(.043,.051,.062), reflector=(.75,.008,.006),
               cabDark=(.005,.006,.008), cabAmberCup=(.49,.082,.002),
               opticChrome=(.52,.56,.58), opticGlass=(.76,.85,.89,.20),
@@ -114,3 +115,5 @@ def visual(g):
     latches(g)
     hydraulics(g)
     lamps(g)
+    COLORS.update(side_print.INK)
+    side_print.build(g)

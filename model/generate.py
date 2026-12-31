@@ -19,6 +19,12 @@ scene = bpy.context.scene
 scene.unit_settings.system = 'METRIC'
 g = Geometry()
 visual(g)
+# Use the same single set of meshes for both print colors.
+args = sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else []
+if args not in ([], ["black"], ["white"]):
+    raise ValueError("Optional argument after -- must be black or white")
+if args == ["white"]:
+    COLORS.update(panel=(.01,.01,.01), printInk=(.92,.92,.92))
 origin = {**PIVOTS, **{"lock"+key: pos for key, pos in CATCH.items()}}
 axes = Matrix.Rotation(1.5707963267948966, 4, 'X')
 collections = {}
@@ -27,7 +33,7 @@ for ((_, part), key), tris in g.parts.items():
         group = bpy.data.collections.new(part)
         scene.collection.children.link(group)
         collections[part] = group
-        if part in TOP:
+        if part in TOP or (part.startswith('print') and not args):
             group.hide_viewport = group.hide_render = True
     name = part + '_' + key
     mesh = bpy.data.meshes.new(name)
@@ -51,6 +57,6 @@ for ((_, part), key), tris in g.parts.items():
         mesh.transform(Matrix.Translation(anchor).inverted())
     obj.matrix_world = axes @ Matrix.Translation(anchor)
 
-assert {*TOP, *PIVOTS, 'Chassis', 'Feet', 'Ram'} <= collections.keys()
+assert {*TOP, *PIVOTS, 'Chassis', 'Feet', 'Ram', 'printLeft', 'printRight'} <= collections.keys()
 print("SK 30:", len(collections), "collections,", len(scene.objects), "meshes")
 bpy.ops.wm.save_as_mainfile(filepath=str(out))

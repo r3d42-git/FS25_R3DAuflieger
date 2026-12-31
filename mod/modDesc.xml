@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <modDesc descVersion="105">
   <author>R3D42</author>
-  <version>1.0.0.0</version>
+  <version>1.0.1.0</version>
   <title>
     <de>R3D SK 30 · Dreiseitenkipper</de>
     <en>R3D SK 30 · Three-way tipper</en>
@@ -32,6 +32,22 @@
     <text name="r3dPanels">
       <de>Bordwände</de>
       <en>Sideboards</en>
+    </text>
+    <text name="r3dSidePrint">
+      <de>Seitenaufdruck</de>
+      <en>Side graphics</en>
+    </text>
+    <text name="r3dPlain">
+      <de>Ohne Aufdruck</de>
+      <en>No graphics</en>
+    </text>
+    <text name="r3dPrintBlack">
+      <de>R3D SK 30 · Schwarz</de>
+      <en>R3D SK 30 · Black</en>
+    </text>
+    <text name="r3dPrintWhite">
+      <de>R3D SK 30 · Weiß</de>
+      <en>R3D SK 30 · White</en>
     </text>
     <text name="r3dTruckBlack">
       <de>R3D-Rahmenschwarz</de>

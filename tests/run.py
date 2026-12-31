@@ -20,7 +20,7 @@ def run():
                 assert z.read(name).startswith(b'DDS ')
         desc = ET.fromstring(z.read('modDesc.xml'))
         assert desc.findtext('author') == 'R3D42'
-        assert desc.findtext('version') == '1.0.0.0'
+        assert desc.findtext('version') == '1.0.1.0'
         assert desc.find('multiplayer').get('supported') == 'false'
         kind = desc.find('vehicleTypes/type')
         spec = desc.find('specializations/specialization')
@@ -35,6 +35,28 @@ def run():
         assert scene.find('Shapes').get('externalShapesFile') in names
         assert {f.get('filename').replace('.png', '.dds') for f in scene.find('Files')
                 if not f.get('filename').startswith('$data/')} <= names
+        # Graphics stay on the swinging lower panels for both body heights.
+        options = v.findall('designConfigurations/designConfiguration')
+        assert [o.get('name') for o in options] == [
+            '$l10n_r3dPlain', '$l10n_r3dPrintBlack', '$l10n_r3dPrintWhite']
+        assert [o.get('isDefault') for o in options] == ['true', 'false', 'false']
+        materials = {m.get('materialId'): m for m in scene.find('Materials')}
+        for side in ('Left','Right'):
+            key = 'print' + side
+            group = scene.find(f"Scene//*[@name='leaf{side}']/TransformGroup[@name='{key}']")
+            assert group.get('visibility') == 'false' and len(group) == 3
+            ink, white, red = [group.find(f"Shape[@name='{key}_print{c}']") for c in ('Ink','White','Red')]
+            assert ink.get('shapeId') == white.get('shapeId') != red.get('shapeId')
+            assert red.get('visibility','true') == 'true'
+            for shape, color in [(ink, '0.009 0.011 0.014'), (white, '0.92 0.92 0.92'), (red, '0.79 0.027 0.006')]:
+                material = materials[shape.get('materialIds')]
+                assert material.find("CustomParameter[@name='colorScale']").get('value') == color
+            for i, option in enumerate(options):
+                assert option.get('price') == '0'
+                active = {item.get('node'): item.get('visibilityActive') == 'true' for item in option}
+                assert active[key] == (i != 0)
+                assert active[ink.get('name')] == (i == 1) and active[white.get('name')] == (i == 2)
+                assert red.get('name') not in active
         wheels = v.findall('wheels/wheelConfigurations/wheelConfiguration')
         assert [w.get('brand') for w in wheels] == ['CONTINENTAL','MICHELIN','BKT','ALLIANCE']
         for w in wheels:
@@ -74,7 +96,7 @@ def run():
             script.write_bytes(z.read(script.name))
             result = json.loads(subprocess.check_output(['lua', ROOT/'tests/check_side_hold.lua', script]))
             assert result['simulated_runs'] == 12
-    print('OK: ZIP, two bodies, four tire sets, three tip sides and twelve Lua simulations')
+    print('OK: ZIP, three print options, two bodies, four tire sets, three tip sides and twelve Lua simulations')
 
 
 if __name__ == '__main__':

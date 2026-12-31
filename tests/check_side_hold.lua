@@ -1,6 +1,16 @@
 -- Run the packaged specialization against a small lateral dynamics fixture.
 -- Two limiting cases: the entire rig slides, or the kingpin stays fixed.
 local output, lines = print, {}
+local rigid = arg[2] == "rigid"
+local rear, front = rigid and -1.790077 or -2.36, rigid and 3.066002 or 3.25
+local tridem = arg[2] == "tk20"
+local drawbar = arg[2] == "tk15" or tridem
+local long = arg[2] == "dk20"
+local turntable = arg[2] == "dk15" or long
+if drawbar then rear, front = -.28, tridem and 4.68 or 3.98 end
+local height = rigid and .94 or .75
+if turntable then height, rear, front = 1.10, -1.10, 1.29 end
+if long then rear, front = -1.12, 1.99 end
 function print(line) lines[#lines+1] = line end
 Trailer, Wheels = {TIPSTATE_CLOSING=3}, {}
 SpecializationUtil = {
@@ -18,7 +28,11 @@ function driver:getAxisForward() return self.pedal end
 function driver:getCruiseControlAxis() return self.cruise end
 local b = {isServer=true, attached=true, isAddedToPhysics=true, components={{node=7}},
     spec_trailer={}, tip=Trailer.TIPSTATE_CLOSING, mass=5.4, along=0, contact={true,true,true,true}}
-function b:getAttacherVehicle() return self.attached and driver end
+if rigid then b.spec_motorized = {} end
+if turntable then b.typeName = "FS25_R3DAnhaengerPack.r3d" .. arg[2]:upper() end
+if drawbar then b.typeName = "FS25_R3DAnhaengerPack.r3d" .. arg[2]:upper() end
+if tridem then b.spec_wheels = {wheels={1,2,3,4,5,6}} end
+function b:getAttacherVehicle() assert(not rigid) return self.attached and driver end
 function b:getRootVehicle() return driver end
 function b:getTipState() return self.tip end
 function b:getWheelFromWheelIndex(i) return {physics={hasGroundContact=self.contact[i]}} end
@@ -33,17 +47,17 @@ end
 function localToWorld(node,x,y,z)
     assert(node==7 and x==0)
     local offset = b.offset
-    if z==3.25 then
-        close(y,1.212)
+    if z==front then
+        close(y,rigid and .94 or turntable and 1.04 or drawbar and .825 or 1.212)
         if b.pivot then offset=0 end
     else
-        close(y,.75)
-        close(z,-2.36)
+        close(y,height)
+        close(z,rear)
     end
     return 345+nx*offset-nz*(z+b.along), 120+y, -208+nz*offset+nx*(z+b.along)
 end
 local function point(node,x,y,z)
-    local a,b,c = localToWorld(node,0,.75,-2.36)
+    local a,b,c = localToWorld(node,0,height,rear)
     close(x,a) close(y,b) close(z,c)
 end
 function getVelocityAtWorldPos(node,x,y,z)
@@ -94,6 +108,8 @@ for _,pivot in ipairs({true,false}) do
             b.spec_trailer.currentTipSideIndex=nil
             events.onEndTipping(b)
             assert(lines[#lines]:find(side==2 and "left closed" or "right closed"))
+            if turntable then assert(lines[#lines]:find("R3D " .. arg[2]:upper())) end
+            if drawbar then assert(lines[#lines]:find("R3D " .. arg[2]:upper())) end
             assert(not b.r3dSideHold)
             runs=runs+1
         end
@@ -117,11 +133,27 @@ start(2) driver.cruise=1 inactive() driver.cruise=0
 start(2) driver.speed=.6 inactive() driver.speed=0
 start(3) b.along=.12 inactive() b.along=0
 start(2) b.contact[2],b.contact[4]=false,false inactive() b.contact[2],b.contact[4]=true,true
-start(2) b.attached=false inactive() b.attached=true
+if tridem then
+    b.contact = {false,false,false,false,true,true}
+    start(2) tick(16)
+    assert(b.r3dSideHold)
+    b.contact[6] = false
+    inactive()
+    b.contact = {true,true,true,true}
+end
+if not rigid then start(2) b.attached=false inactive() b.attached=true end
 start(2) b.isAddedToPhysics=false inactive() b.isAddedToPhysics=true
 start(3) b.tip=0 inactive() b.tip=3
 start(2) b.speed=.8 inactive()
 start(3) b.offset=1 tick(16) inactive()
 start(3) events.onStartTipping(b) inactive()
 start(2) tick(15000) inactive()
+if rigid or long then
+    b.spec_wheels={wheels={1,2,3,4,5,6}}
+    b.contact={false,false,false,false,true,true}
+    start(2) b.offset=.01 tick(16)
+    assert(b.r3dSideHold and calls==before+1)
+    b.contact[6]=false tick(16)
+    assert(not b.r3dSideHold and calls==before+1)
+end
 output(string.format('{"simulated_runs":%d,"peak_mm":%.2f}',runs,peak*1000))
