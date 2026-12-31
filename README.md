@@ -2,7 +2,7 @@
 
 **Dreiseiten-Sattelkipper für Farming Simulator 25 · V1.0.0.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.0.0/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.0.0)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.0.0/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.0.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
 ![Cremefarbener R3D SK 30 am passenden R3D-truck](docs/images/Gespann.png)
 
