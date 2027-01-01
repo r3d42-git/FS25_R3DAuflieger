@@ -1,14 +1,66 @@
 <?xml version='1.0' encoding='utf-8'?>
 <modDesc descVersion="105">
   <author>R3D42</author>
-  <version>1.2.0.0</version>
+  <version>1.2.0.1</version>
   <title>
     <de>R3D SK 30 + TD 20 · Tandem-Dolly</de>
     <en>R3D SK 30 + TD 20 · Tandem dolly</en>
   </title>
   <description>
-    <de>Zweiachsiger Sattelkipper für den R3D-truck. 30.000 l oder 40.000 l mit festem 50-cm-Aufsatz. Mit dem separat kaufbaren R3D TD 20 passt der SK 30 auch an Traktoren mit Zugmaul.</de>
-    <en>Twin-axle semi-trailer for the R3D-truck. 30,000 l or 40,000 l with fixed 50 cm extensions. The separately purchasable R3D TD 20 connects the SK 30 to tractors with a pin hitch.</en>
+    <de><![CDATA[TRIORD R3D SK 30
+Shopkategorie: Sattelauflieger
+Preis: ab 39.500 €
+Kapazität: 30.000 oder 40.000 l
+
+TRIORD R3D TD 20
+Shopkategorie: Diverses
+Preis: 21.500 €
+
+Ausstattung
+SK 30: Zweiachsiger Dreiseiten-Sattelkipper
+Optionaler fester 50-cm-Bordwandaufsatz
+Seitenaufdruck in Schwarz oder Weiß wählbar
+TD 20: Tandem-Dolly mit Zugöse und Sattelplatte
+Vier Reifensätze für beide Fahrzeuge
+
+Einzelspieler auf PC und Mac
+Mehrspieler nicht getestet (deaktiviert)
+
+Hinweise
+Der SK 30 passt direkt an den R3D-truck.
+Für Traktoren mit Zugmaul den TD 20 separat kaufen.
+Der Dolly passt nicht an die K80.
+Dolly und Auflieger mit derselben Reifengruppe wählen.
+Der TD 20 hält bei Motor-Aus die Stellung beider
+Kupplungen und gibt sie beim Motorstart wieder frei.
+Der KI-Helfer kippt nach hinten.]]></de>
+    <en><![CDATA[TRIORD R3D SK 30
+Shop category: Semi Trailers
+Price: from $39,500
+Capacity: 30,000 or 40,000 l
+
+TRIORD R3D TD 20
+Shop category: Miscellaneous
+Price: $21,500
+
+Equipment
+SK 30: Twin-axle three-way tipping semi-trailer
+Optional fixed 50 cm side extensions
+Choice of black or white side graphics
+TD 20: Tandem dolly with drawbar eye and fifth wheel
+Four tyre options for both vehicles
+
+Single player on PC and Mac
+Multiplayer not tested (disabled)
+
+Notes
+The SK 30 couples directly to the R3D-truck.
+For tractors with a pin hitch, buy the TD 20 separately.
+The dolly does not fit a K80 ball hitch.
+Match the tyre group on the dolly and semi-trailer.
+The TD 20 holds both joints at their current angles
+when parked and releases them when the engine starts.
+The AI worker tips to the rear.]]></en>
   </description>
   <iconFilename>icon.dds</iconFilename>
   <multiplayer supported="false" />

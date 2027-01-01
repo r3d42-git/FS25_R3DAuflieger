@@ -20,7 +20,7 @@ def run():
                 assert z.read(name).startswith(b'DDS ')
         desc = ET.fromstring(z.read('modDesc.xml'))
         assert desc.findtext('author') == 'R3D42'
-        assert desc.findtext('version') == '1.2.0.0'
+        assert desc.findtext('version') == '1.2.0.1'
         assert desc.find('multiplayer').get('supported') == 'false'
         assert [x.get('xmlFilename') for x in desc.find('storeItems')] == ['r3dSK30.xml','r3dTD20.xml']
         assert [x.get('filename') for x in desc.find('extraSourceFiles')] == ['R3DParkHold.lua']
