@@ -1,8 +1,8 @@
 # TRIORD R3D SK 30 + TD 20
 
-**Dreiseiten-Sattelkipper und Tandem-Dolly für Farming Simulator 25 · V1.2.0.0 · PC und Mac · Einzelspieler**
+**Dreiseiten-Sattelkipper und Tandem-Dolly für Farming Simulator 25 · V1.2.1.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.2.0/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release v1.2.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.2.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/download/v1.2.1/FS25_R3DAuflieger.zip) · [Handbuch als PDF](docs/R3D-SK30.pdf) · [Release v1.2.1](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.2.1) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
 ![R3D SK 30 mit TRIORD-Schild unter der großen Triquetta](docs/images/TRIORD.png)
 
@@ -21,7 +21,9 @@ Beide Fahrzeuge stecken in **einer ZIP** und sind im Spiel einzeln kaufbar. Du b
 
 ## Installation
 
-1. Lade **FS25_R3DAuflieger.zip** aus dem [Release v1.2.0](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.2.0) herunter. Die von GitHub erzeugten Archive „Source code“ enthalten den Quellcode für Entwickler.
+Unter **Installiert** findest du jetzt Shopkategorien, Preise und Ausstattung von SK 30 und TD 20.
+
+1. Lade **FS25_R3DAuflieger.zip** aus dem [Release v1.2.1](https://github.com/r3d42-git/FS25_R3DAuflieger/releases/tag/v1.2.1) herunter. Die von GitHub erzeugten Archive „Source code“ enthalten den Quellcode für Entwickler.
 2. Lege die ZIP bei beendetem Spiel ungeöffnet in den Ordner `mods` deines LS25-Profils. Ersetze eine frühere Version der Auflieger-ZIP.
 3. Aktiviere **R3D SK 30 + TD 20 · Tandem-Dolly** bei der Spielstandauswahl. Das Paket enthält Lua-Skripte und ist für Einzelspieler auf PC und Mac ausgelegt.
 
